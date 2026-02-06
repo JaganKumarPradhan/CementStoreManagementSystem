@@ -1,0 +1,99 @@
+﻿@model CementStoreManagementSystem.Models.Supplier
+@{
+    ViewBag.Title = "DeleteSupplier";
+}
+<style>
+    .delete-supplier-container {
+        background: #f8d7da; /* soft red/pink */
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 40px 0;
+    }
+
+        .delete-supplier-container h2 {
+            color: #721c24;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .delete-supplier-container h4 {
+            color: #721c24;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .delete-supplier-container table {
+            margin: 0 auto;
+            background: #fff;
+            border-collapse: collapse;
+            width: 60%;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+            .delete-supplier-container table td {
+                padding: 12px 15px;
+                border-bottom: 1px solid #ccc;
+            }
+
+            .delete-supplier-container table tr:last-child td {
+                border-bottom: none;
+            }
+
+        .delete-supplier-container div {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .delete-supplier-container input[type="submit"] {
+            background: #c82333;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+            .delete-supplier-container input[type="submit"]:hover {
+                background: #a71d2a;
+            }
+
+        .delete-supplier-container a {
+            display: inline-block;
+            margin-left: 10px;
+            color: #155724;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+            .delete-supplier-container a:hover {
+                text-decoration: underline;
+            }
+</style>
+
+<div class="delete-supplier-container">
+    <h2>DeleteSupplier</h2>
+    <h4>Are you sure you want to delete this record?</h4>
+
+    @using (Html.BeginForm())
+    {
+        @Html.HiddenFor(x => x.SupplierID)
+        <table>
+            <tr>
+                <td>Supplier Name</td>
+                <td>@Html.DisplayFor(x => x.SupplierName)</td>
+            </tr>
+            <tr>
+                <td>Mobile</td>
+                <td>@Html.DisplayFor(x => x.Mobile)</td>
+            </tr>
+            <tr>
+                <td>Address</td>
+                <td>@Html.DisplayFor(x => x.Address)</td>
+            </tr>
+        </table>
+        <div>
+            <input type="submit" value="Delete" />
+            @Html.ActionLink("Cancel", "GetSupplierList")
+        </div>
+    }
+</div>

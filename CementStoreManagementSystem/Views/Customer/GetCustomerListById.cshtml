@@ -1,0 +1,22 @@
+﻿@model CementStoreManagementSystem.Models.Customer
+@{
+    ViewBag.Title = "GetCustomerListById";
+}
+
+<h2>GetCustomerListById</h2>
+
+<table>
+    <tr>
+        <th>Customer Name</th>
+        <th>Mobile</th>
+        <th>Address</th>
+    </tr>
+   
+        <tr>
+            <td>@Html.DisplayFor(x => x.CustomerName)</td>
+            <td>@Html.DisplayFor(x => x.Mobile)</td>
+            <td>@Html.DisplayFor(x => x.Address)</td>       
+        </tr>
+    
+</table>
+<div>@Html.ActionLink("Back to list","GetCustomerList")</div>

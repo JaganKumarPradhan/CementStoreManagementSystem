@@ -1,0 +1,131 @@
+﻿@model IEnumerable<CementStoreManagementSystem.Models.OrderDetail>
+@{
+    ViewBag.Title = "GetOrderDetails";
+}
+
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #f0f8ff, #e6f2ff); /* light blue gradient */
+        padding: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #003366; /* dark blue */
+        font-size: 32px;
+        margin-bottom: 20px;
+        text-shadow: 1px 1px 2px #aaa;
+    }
+
+    /* Add button */
+    a.btn-add {
+        display: inline-block;
+        background: linear-gradient(45deg, #0077b6, #00b4d8); /* blue gradient */
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-decoration: none;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        a.btn-add:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+    /* Table styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        background-color: #ffffff;
+    }
+
+        table th, table td {
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        table th {
+            background: linear-gradient(to right, #80d800, #0077b6); /* blue header */
+            color: white;
+            text-transform: uppercase;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #d0f4fd; /* light blue */
+        }
+
+        table tr:nth-child(odd) {
+            background-color: #f0faff; /* lighter blue */
+        }
+
+        table tr:hover {
+            background-color: #90e0ef; /* highlight on hover */
+            transition: 0.3s;
+        }
+
+    /* Action buttons */
+    .action-btn {
+        padding: 6px 12px;
+        margin: 0 3px;
+        border-radius: 20px;
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+        .action-btn.edit {
+            background-color: #007f5f; /* green */
+        }
+
+            .action-btn.edit:hover {
+                background-color: #2b9348;
+            }
+
+        .action-btn.delete {
+            background-color: #d00000; /* red */
+        }
+
+            .action-btn.delete:hover {
+                background-color: #9d0208;
+            }
+</style>
+
+<h2>Get Order Details List</h2>
+
+<div>
+    @Html.ActionLink("Add OrderDetail", "InsertOrderDetails", null, new { @class = "btn-add" })
+</div>
+
+<table>
+    <tr>
+        <th>OrderID</th>
+        <th>ProductID</th>
+        <th>Quantity</th>
+        <th>Price</th>
+        <th>Total</th>
+        <th>Actions</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(x => item.OrderID)</td>
+            <td>@Html.DisplayFor(x => item.ProductID)</td>
+            <td>@Html.DisplayFor(x => item.Quantity)</td>
+            <td>@Html.DisplayFor(x => item.Price)</td>
+            <td>@Html.DisplayFor(x => item.Total)</td>
+            <td>
+                @Html.ActionLink("Edit", "UpdateOrderDetails", new { id = item.OrderDetailID }, new { @class = "action-btn edit" }) |
+                @Html.ActionLink("Delete", "DeleteOrderDetails", new { id = item.OrderDetailID }, new { @class = "action-btn delete" })
+            </td>
+        </tr>
+    }
+</table>

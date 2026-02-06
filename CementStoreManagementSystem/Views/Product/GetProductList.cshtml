@@ -1,0 +1,144 @@
+﻿@model IEnumerable<CementStoreManagementSystem.Models.Product>
+@{
+    ViewBag.Title = "GetProductList";
+}
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #ffecd2, #fcb69f); /* Page gradient background */
+        padding: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #fff;
+        font-size: 32px;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 6px #555;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+        /* Add Product button */
+        a.btn-add {
+            display: inline-block;
+            background: linear-gradient(45deg, #36d1dc, #5b86e5);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+            a.btn-add:hover {
+                transform: scale(1.05);
+                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            }
+
+    /* Table styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        background-color: #fff;
+    }
+
+        table th, table td {
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        table th {
+            background: linear-gradient(to right, #ff6a00, #ee0979);
+            color: white;
+            text-transform: uppercase;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #fce4ec;
+        }
+
+        table tr:nth-child(odd) {
+            background-color: #fff0f5;
+        }
+
+        table tr:hover {
+            background-color: #ffe066;
+            transition: 0.3s;
+        }
+
+        /* Action links */
+        table td a {
+            padding: 5px 10px;
+            margin: 0 3px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: white;
+            transition: 0.3s;
+        }
+
+            table td a:first-child { /* Edit */
+                background-color: #28a745;
+            }
+
+                table td a:first-child:hover {
+                    background-color: #218838;
+                }
+
+            table td a:last-child { /* Delete */
+                background-color: #dc3545;
+            }
+
+                table td a:last-child:hover {
+                    background-color: #c82333;
+                }
+        /* Product table column headers style */
+        table th {
+            background: linear-gradient(to right, #ff7e5f, #feb47b); /* warm orange gradient */
+            color: #ffffff; /* white text for contrast */
+            text-transform: uppercase; /* uppercase text */
+            letter-spacing: 1px; /* spacing between letters */
+            font-size: 16px; /* font size */
+            font-weight: bold; /* bold text */
+            padding: 12px 15px; /* padding */
+            border-bottom: 3px solid #ff6f61; /* bottom border for separation */
+            text-align: center; /* center text */
+        }
+            t-align center{} /* center text */
+        
+
+</style>
+<h2>GetProductList</h2>
+@Html.ActionLink("Add Product", "InsertProduct", null, new { @class = "btn-add" })
+
+<table>
+    <tr>
+        <th>Product Name</th>
+        <th>Brand</th>
+        <th>Quanlity</th>
+        <th>PricePerBag</th>
+        <th>SupplierID</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(x => item.ProductName)</td>
+            <td>@Html.DisplayFor(x => item.Brand)</td>
+            <td>@Html.DisplayFor(x => item.Quantity)</td>
+            <td>@Html.DisplayFor(x => item.PricePerBag)</td>
+            <td>@Html.DisplayFor(x => item.SupplierID)</td>
+            <td>
+                @Html.ActionLink("Edit", "UpdateProduct", new { id = item.ProductID }) |
+                @Html.ActionLink("Delete", "DeleteProduct", new { id = item.ProductID })
+            </td>
+        </tr>
+    }
+</table>

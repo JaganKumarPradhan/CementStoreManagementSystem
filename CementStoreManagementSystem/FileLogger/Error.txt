@@ -1,0 +1,19 @@
+﻿2025-10-24 15:12:47.6842|ERROR|CementStoreManagementSystem.Controllers.ProductController|[GET] Error occurred while fetching product with ID = 9|System.NullReferenceException: Object reference not set to an instance of an object.
+   at CementStoreManagementSystem.Controllers.ProductController.UpdateProduct(Int32 id) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\ProductController.cs:line 114
+2025-10-24 22:56:55.5085|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] Error in InsertCustomerOrder|System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at CementStoreManagementSystem.Repository.CustomerOrderRepository.InsertCustomerOrder(CustomerOrder customerOrder) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Repository\CustomerOrderRepository.cs:line 29
+   at CementStoreManagementSystem.Controllers.CustomerOrderController.InsertCustomerOrder(CustomerOrderViewModel vm) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\CustomerOrderController.cs:line 145
+2025-10-24 22:57:40.5955|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] Error in InsertCustomerOrder|System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at CementStoreManagementSystem.Repository.CustomerOrderRepository.InsertCustomerOrder(CustomerOrder customerOrder) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Repository\CustomerOrderRepository.cs:line 29
+   at CementStoreManagementSystem.Controllers.CustomerOrderController.InsertCustomerOrder(CustomerOrderViewModel vm) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\CustomerOrderController.cs:line 145
+2026-01-27 13:58:28.0626|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:00:11.6062|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:00:19.7461|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:06:39.0430|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:07:46.6350|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:18:15.2955|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] Error in InsertCustomerOrder|System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at CementStoreManagementSystem.Repository.ProductRepository.UpdateProduct(Product product) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Repository\ProductRepository.cs:line 36
+   at CementStoreManagementSystem.Controllers.CustomerOrderController.InsertCustomerOrder(CustomerOrderViewModel vm) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\CustomerOrderController.cs:line 164

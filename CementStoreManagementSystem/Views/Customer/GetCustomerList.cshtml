@@ -1,0 +1,123 @@
+﻿@model IEnumerable<CementStoreManagementSystem.Models.Customer>
+@{
+    ViewBag.Title = "GetCustomerList";
+}
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #fdfbfb, #ebedee);
+        padding: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        font-size: 32px;
+        margin-bottom: 20px;
+        text-shadow: 1px 1px 3px #aaa;
+    }
+
+    /* Add Customer button */
+    a.btn-add {
+        display: inline-block;
+        background: linear-gradient(45deg, #36d1dc, #5b86e5);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-decoration: none; /* remove underline */
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        a.btn-add:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+    /* Table styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        background-color: #ffffff;
+    }
+
+        table th, table td {
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        table th {
+            background: linear-gradient(to right, #ff512f, #dd2476); /* colorful header */
+            color: white;
+            text-transform: uppercase;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #ffe6f0; /* light pink */
+        }
+
+        table tr:nth-child(odd) {
+            background-color: #fff0f5; /* lighter pink */
+        }
+
+        table tr:hover {
+            background-color: #ffd54f; /* highlight on hover */
+            transition: 0.3s;
+        }
+
+        /* Action links */
+        table td a {
+            padding: 6px 12px;
+            margin: 0 3px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none; /* remove underline */
+            transition: 0.3s;
+        }
+
+            table td a:first-child { /* Edit */
+                background-color: #4caf50;
+            }
+
+                table td a:first-child:hover {
+                    background-color: #388e3c;
+                }
+
+            table td a:last-child { /* Delete */
+                background-color: #f44336;
+            }
+
+                table td a:last-child:hover {
+                    background-color: #d32f2f;
+                }
+</style>
+<h2>GetCustomerList</h2>
+<div>@Html.ActionLink("Add Customer", "InsertCustomer", null, new { @class = "btn-add" })</div>
+
+<table>
+    <tr>
+        <th>Customer Name</th>
+        <th>Mobile</th>
+        <th>Address</th>
+        <th>Action</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(x => item.CustomerName)</td>
+            <td>@Html.DisplayFor(x => item.Mobile)</td>
+            <td>@Html.DisplayFor(x => item.Address)</td>
+            <td>
+                @Html.ActionLink("Edit", "UpdateCustomer", new { id = item.CustomerID }) |
+                @Html.ActionLink("Delete", "DeleteCustomer", new { id = item.CustomerID })
+            </td>
+        </tr>
+    }
+</table>
+

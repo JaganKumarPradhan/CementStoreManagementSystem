@@ -1,0 +1,144 @@
+﻿@model IEnumerable<CementStoreManagementSystem.Models.Supplier>
+@{
+    ViewBag.Title = "GetSupplierList";
+}
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(to right, #fdfbfb, #ebedee);
+        padding: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        font-size: 32px;
+        margin-bottom: 20px;
+        text-shadow: 1px 1px 3px #aaa;
+    }
+
+    /* Add Supplier button */
+    a.btn-add {
+        display: inline-block;
+        background: linear-gradient(45deg, #36d1dc, #5b86e5);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-decoration: none; /* remove underline */
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        a.btn-add:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+    /* Table styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        background-color: #ffffff;
+    }
+
+        table th, table td {
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* Column headers style (second CSS code style) */
+        table th {
+            background: linear-gradient(to right, #36d1dc, #5b86e5); /* blue gradient */
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 12px 15px;
+            border-bottom: 3px solid #2c3e50;
+            text-align: center;
+        }
+
+        /* Table rows */
+        table tr:nth-child(even) {
+            background-color: #e8f6f9; /* light blue */
+        }
+
+        table tr:nth-child(odd) {
+            background-color: #f0fcff; /* very light blue */
+        }
+
+        table tr:hover {
+            background-color: #ffd54f; /* highlight on hover */
+            transition: 0.3s;
+        }
+
+        /* Action links */
+        table td a {
+            padding: 6px 12px;
+            margin: 0 3px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none; /* remove underline */
+            transition: 0.3s;
+        }
+
+            table td a:first-child { /* Edit */
+                background-color: #4caf50;
+            }
+
+                table td a:first-child:hover {
+                    background-color: #388e3c;
+                }
+
+            table td a:last-child { /* Delete */
+                background-color: #f44336;
+            }
+
+                table td a:last-child:hover {
+                    background-color: #d32f2f;
+                }
+        /* Column headers style */
+        table th {
+            background: linear-gradient(to right, #36d1dc, #5b86e5); /* blue gradient */
+            color: white; /* text color */
+            text-transform: uppercase; /* uppercase text */
+            letter-spacing: 1px; /* spacing between letters */
+            font-size: 16px; /* font size */
+            font-weight: bold; /* bold text */
+            padding: 12px 15px; /* padding */
+            border-bottom: 3px solid #2c3e50; /* bottom border for separation */
+            text-align: center; /* center text */
+        }
+
+</style>
+
+<h2>GetSupplierList</h2>
+@Html.ActionLink("Add Supplier", "InsertSupplier", null, new { @class = "btn-add" })
+
+<table>
+    <tr>
+        <th>Supplier Name</th>
+        <th>Mobile</th>
+        <th>Address</th>
+        <th>Actions</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@Html.DisplayFor(x => item.SupplierName)</td>
+            <td>@Html.DisplayFor(x => item.Mobile)</td>
+            <td>@Html.DisplayFor(x => item.Address)</td>
+            <td>
+                @Html.ActionLink("Edit", "UpdateSupplier", new { id = item.SupplierID }) |
+                @Html.ActionLink("Delete", "DeleteSupplier", new { id = item.SupplierID })
+            </td>
+        </tr>
+    }
+</table>

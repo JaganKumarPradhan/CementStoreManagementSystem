@@ -1,0 +1,690 @@
+﻿2025-10-22 18:42:05.8676|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-22 18:42:07.8095|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-22 18:42:15.7655|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-22 18:42:15.8546|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-22 18:42:19.1165|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-22 18:42:19.1425|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 14:56:36.8931|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 14:56:38.7816|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 14:56:49.2967|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 14:56:49.3128|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 14:56:54.8325|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 14:56:55.7671|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 14:57:08.0127|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-24 14:57:08.0127|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] Product inserted successfully: Shri Cement, ID = 0|
+2025-10-24 14:57:08.1174|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-24 14:57:08.1296|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 14:57:08.1296|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 14:57:10.7031|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] called for ProductID = 9|
+2025-10-24 14:58:12.6384|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 14:58:15.8210|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 14:58:21.4062|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] called for ProductID = 9|
+2025-10-24 15:12:47.6842|ERROR|CementStoreManagementSystem.Controllers.ProductController|[GET] Error occurred while fetching product with ID = 9|System.NullReferenceException: Object reference not set to an instance of an object.
+   at CementStoreManagementSystem.Controllers.ProductController.UpdateProduct(Int32 id) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\ProductController.cs:line 114
+2025-10-24 15:12:47.8906|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] method execution completed for ProductID = 9|
+2025-10-24 15:13:14.3121|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:13:17.8151|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:13:25.8306|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] called for ProductID = 9|
+2025-10-24 15:19:17.2683|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:19:18.0198|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:19:30.1025|WARN|CementStoreManagementSystem.Controllers.ProductController|[GET] No product found with ID = 9|
+2025-10-24 15:19:30.1025|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] method execution completed for ProductID = 9|
+2025-10-24 15:19:35.1097|WARN|CementStoreManagementSystem.Controllers.ProductController|[GET] No product found with ID = 9|
+2025-10-24 15:19:35.1097|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] method execution completed for ProductID = 9|
+2025-10-24 15:20:49.4635|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:20:50.8942|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:22:20.3166|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:22:21.2765|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:22:33.2273|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] called for ProductID = 9|
+2025-10-24 15:22:33.2607|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] Product retrieved successfully: Shri Cement|
+2025-10-24 15:22:33.2607|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] method execution completed for ProductID = 9|
+2025-10-24 15:22:41.7612|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [POST] called for ProductID = 9|
+2025-10-24 15:22:41.9027|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] Product updated successfully: Shri Cement, ID = 9|
+2025-10-24 15:22:41.9027|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [POST] method execution completed for ProductID = 9|
+2025-10-24 15:22:41.9217|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:22:41.9217|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:22:46.5474|INFO|CementStoreManagementSystem.Controllers.ProductController|DeleteProduct() [GET] called for ProductID = 9|
+2025-10-24 15:22:46.5474|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] Product loaded for deletion: Shri Cement|
+2025-10-24 15:22:46.5474|INFO|CementStoreManagementSystem.Controllers.ProductController|DeleteProduct() [GET] execution completed for ProductID = 9|
+2025-10-24 15:22:48.4715|INFO|CementStoreManagementSystem.Controllers.ProductController|ConfirmDeleteProduct() [POST] called for ProductID = 9|
+2025-10-24 15:22:48.5176|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] Product deleted successfully: Shri Cement, ID = 9|
+2025-10-24 15:22:48.5176|INFO|CementStoreManagementSystem.Controllers.ProductController|ConfirmDeleteProduct() [POST] execution completed for ProductID = 9|
+2025-10-24 15:22:48.5176|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:22:48.5176|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:22:51.0496|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 15:22:51.0496|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 15:22:54.0962|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-24 15:22:54.0962|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] Product inserted successfully: Shri Cement, ID = 0|
+2025-10-24 15:22:54.1410|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-24 15:22:54.1410|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:22:54.1410|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:22:58.0958|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] called for ProductID = 10|
+2025-10-24 15:22:58.0958|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] Product retrieved successfully: Shri Cement|
+2025-10-24 15:22:58.0958|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [GET] method execution completed for ProductID = 10|
+2025-10-24 15:23:04.0335|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [POST] called for ProductID = 10|
+2025-10-24 15:23:04.0335|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] Product updated successfully: Shri Cement, ID = 10|
+2025-10-24 15:23:04.0335|INFO|CementStoreManagementSystem.Controllers.ProductController|UpdateProduct() [POST] method execution completed for ProductID = 10|
+2025-10-24 15:23:04.0763|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:23:04.0793|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:23:33.6645|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:23:33.6645|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:23:50.5062|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:23:51.5920|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:25:32.4591|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:25:33.0766|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:25:44.3867|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:25:44.4651|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:26:35.2120|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is called|
+2025-10-24 15:26:35.3259|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST]  inserted successfully.|
+2025-10-24 15:26:35.3259|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is executed successfully|
+2025-10-24 15:26:37.0471|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:26:37.0471|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:26:43.3539|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer()  [GET] method is called|
+2025-10-24 15:26:43.6489|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer()  [GET] method is executed successfully|
+2025-10-24 15:26:47.8169|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer() [POST] method is called|
+2025-10-24 15:26:47.8469|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer() [POST] method is executed successfully|
+2025-10-24 15:26:49.7646|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:26:49.7656|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:26:52.2345|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer()  [GET] method is called|
+2025-10-24 15:26:52.2686|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer()  [GET] method is executed successfully|
+2025-10-24 15:26:59.7459|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:26:59.7459|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:27:02.1694|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer()  [GET] method is called|
+2025-10-24 15:27:02.1842|INFO|CementStoreManagementSystem.Controllers.CustomerController|UpdateCustomer()  [GET] method is executed successfully|
+2025-10-24 15:27:08.1438|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:27:08.1717|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:27:16.9392|INFO|CementStoreManagementSystem.Controllers.CustomerController|DeleteCustomer()  [GET] method is called|
+2025-10-24 15:27:16.9596|INFO|CementStoreManagementSystem.Controllers.CustomerController|DeleteCustomer()  [GET] method is executed successfully|
+2025-10-24 15:27:21.6654|INFO|CementStoreManagementSystem.Controllers.CustomerController|DeleteCustomer()  [POST] method is called|
+2025-10-24 15:27:21.7153|INFO|CementStoreManagementSystem.Controllers.CustomerController|DeleteCustomer()  [POST] method is executed successfully|
+2025-10-24 15:27:21.7269|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:27:21.7269|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:27:25.7822|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 15:27:25.9116|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 15:27:42.5495|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 15:27:42.6230|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 3 suppliers retrieved successfully.|
+2025-10-24 15:27:44.0313|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 15:28:55.3340|INFO|CementStoreManagementSystem.Controllers.SupplierController|InsertSupplier() [POST] method is called.|
+2025-10-24 15:28:55.3661|INFO|CementStoreManagementSystem.Controllers.SupplierController|New supplier 'Maa Tarini Cement Supply' added successfully with ID = 4.|
+2025-10-24 15:28:56.5026|INFO|CementStoreManagementSystem.Controllers.SupplierController|InsertSupplier() [POST] method execution completed.|
+2025-10-24 15:28:58.8870|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 15:28:58.8914|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-24 15:29:00.1825|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 15:29:53.3859|INFO|CementStoreManagementSystem.Controllers.SupplierController|InsertSupplier() [POST] method is called.|
+2025-10-24 15:30:01.8724|INFO|CementStoreManagementSystem.Controllers.SupplierController|New supplier 'Laxmi Construction Mart' added successfully with ID = 5.|
+2025-10-24 15:30:06.5039|INFO|CementStoreManagementSystem.Controllers.SupplierController|InsertSupplier() [POST] method execution completed.|
+2025-10-24 15:30:22.1170|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 15:30:31.1461|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 5 suppliers retrieved successfully.|
+2025-10-24 15:30:34.0088|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 15:30:46.7650|INFO|CementStoreManagementSystem.Controllers.SupplierController|UpdateSupplier() [GET] method is called with SupplierID = 5|
+2025-10-24 15:30:46.7650|INFO|CementStoreManagementSystem.Controllers.SupplierController|Supplier with SupplierID = 5 loaded successfully for editing.|
+2025-10-24 15:30:46.7650|INFO|CementStoreManagementSystem.Controllers.SupplierController|UpdateSupplier() [GET] method execution completed.|
+2025-10-24 15:30:51.8803|INFO|CementStoreManagementSystem.Controllers.SupplierController|UpdateSupplier() [POST] method called|
+2025-10-24 15:30:51.8803|INFO|CementStoreManagementSystem.Controllers.SupplierController|ModelState is valid for SupplierID: 5|
+2025-10-24 15:30:51.8803|INFO|CementStoreManagementSystem.Controllers.SupplierController|Supplier found with ID: 5|
+2025-10-24 15:30:51.8969|INFO|CementStoreManagementSystem.Controllers.SupplierController|Supplier updated successfully for ID: 5|
+2025-10-24 15:30:51.8969|INFO|CementStoreManagementSystem.Controllers.SupplierController|UpdateSupplier() [POST] method execution completed|
+2025-10-24 15:30:54.0231|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 15:30:54.0231|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 5 suppliers retrieved successfully.|
+2025-10-24 15:30:57.8040|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 15:31:05.0778|INFO|CementStoreManagementSystem.Controllers.SupplierController|DeleteSupplier() [GET] method called with ID: 5|
+2025-10-24 15:31:05.0975|INFO|CementStoreManagementSystem.Controllers.SupplierController|Supplier found with ID: 5|
+2025-10-24 15:31:05.0975|INFO|CementStoreManagementSystem.Controllers.SupplierController|DeleteSupplier() [GET] method execution completed|
+2025-10-24 15:31:06.4092|INFO|CementStoreManagementSystem.Controllers.SupplierController|ConfirmDeleteSupplier() [POST] called with ID: 5|
+2025-10-24 15:31:06.4684|INFO|CementStoreManagementSystem.Controllers.SupplierController|Supplier deleted successfully with ID: 5|
+2025-10-24 15:31:06.4684|INFO|CementStoreManagementSystem.Controllers.SupplierController|ConfirmDeleteSupplier() [POST] method execution completed|
+2025-10-24 15:31:07.8887|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 15:31:07.8953|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-24 15:31:12.4303|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 15:31:33.9548|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 15:31:33.9694|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 15:31:35.7632|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|UpdateCustomerOrder() [GET] method is called with OrderID = 1|
+2025-10-24 15:31:35.7982|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|CustomerOrder with OrderID = 1 loaded successfully.|
+2025-10-24 15:31:35.7982|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|UpdateCustomerOrder() [GET] method execution completed.|
+2025-10-24 15:31:37.5873|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 15:31:37.6038|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 15:31:40.1131|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 15:31:40.1131|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 15:31:41.5809|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method is called.|
+2025-10-24 15:31:41.6344|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|Customer and product lists loaded successfully.|
+2025-10-24 15:31:41.6344|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method execution completed.|
+2025-10-24 15:36:11.7542|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 15:36:12.8963|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 15:36:21.5192|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:36:21.7835|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:36:25.4932|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is executed successfully|
+2025-10-24 15:36:39.8353|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is executed successfully|
+2025-10-24 15:36:49.7721|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:36:49.7990|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 15:37:56.1974|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 15:37:56.2248|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:42:38.2231|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:42:39.1074|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:43:24.1272|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:43:24.1720|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:43:27.3834|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-24 21:43:27.3958|WARN|CementStoreManagementSystem.Controllers.ProductController|[POST] Model validation failed while inserting product.|
+2025-10-24 21:43:27.3958|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-24 21:47:27.9033|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:47:28.4271|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:47:36.0336|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:47:36.2720|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:47:40.5695|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-24 21:47:40.5827|WARN|CementStoreManagementSystem.Controllers.ProductController|[POST] Model validation failed while inserting product.|
+2025-10-24 21:47:40.5827|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-24 21:51:52.7717|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:51:53.4863|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:51:58.6957|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:51:58.7362|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:52:02.5600|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-24 21:52:02.5600|WARN|CementStoreManagementSystem.Controllers.ProductController|[POST] Model validation failed while inserting product.|
+2025-10-24 21:52:02.5600|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-24 21:53:27.8163|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:53:28.1050|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:53:41.1889|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:53:42.2266|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:53:46.0847|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:53:46.1228|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:53:49.4540|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-24 21:53:49.4540|WARN|CementStoreManagementSystem.Controllers.ProductController|[POST] Model validation failed while inserting product.|
+2025-10-24 21:53:49.4540|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-24 21:54:00.7187|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:54:01.9776|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:54:34.8427|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:54:35.9968|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:54:40.2938|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:54:40.4058|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:54:44.9183|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is executed successfully|
+2025-10-24 21:54:46.7782|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:54:46.7816|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:54:48.9464|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 21:54:49.0060|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 21:54:52.9013|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|InsertOrderDetails() [POST] method called.|
+2025-10-24 21:54:52.9013|WARN|CementStoreManagementSystem.Controllers.OrderDetailsController|InsertOrderDetails() [POST] - ModelState is invalid.|
+2025-10-24 21:54:52.9013|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|InsertOrderDetails() [POST] method execution completed.|
+2025-10-24 21:54:58.6418|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 21:54:58.6418|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 21:55:02.4015|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 21:55:02.4095|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-24 21:55:08.8470|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 21:55:18.6706|INFO|CementStoreManagementSystem.Controllers.SupplierController|InsertSupplier() [POST] method is called.|
+2025-10-24 21:55:18.6706|WARN|CementStoreManagementSystem.Controllers.SupplierController|ModelState is invalid in InsertSupplier() [POST].|
+2025-10-24 21:55:23.1817|INFO|CementStoreManagementSystem.Controllers.SupplierController|InsertSupplier() [POST] method execution completed.|
+2025-10-24 21:55:33.0747|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 21:55:33.0803|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-24 21:55:57.2089|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:55:58.7966|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:56:09.7527|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:56:10.6141|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:56:14.2207|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 21:56:14.2816|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 21:56:18.1436|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method is called.|
+2025-10-24 21:56:18.8267|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|Customer and product lists loaded successfully.|
+2025-10-24 21:56:18.8277|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method execution completed.|
+2025-10-24 21:56:22.5725|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 21:56:22.6543|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 21:56:27.2317|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 21:56:27.2377|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 21:56:28.6399|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:56:28.6399|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:56:35.9650|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:56:35.9708|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:56:37.5550|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:56:37.5550|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:56:38.7543|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:56:38.7904|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:56:43.3816|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:56:43.3816|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:56:45.1921|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:56:45.1921|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:56:46.2502|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:56:46.2502|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:56:55.6069|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:56:55.6149|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:56:57.7800|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 21:56:57.7840|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 21:56:59.0535|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 21:56:59.0535|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 21:57:39.0173|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 21:57:39.0173|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 21:57:40.0964|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-24 21:57:40.0964|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-24 21:57:44.9625|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-24 21:57:56.5962|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:57:56.5962|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:57:57.9957|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-24 21:57:57.9957|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-24 21:58:02.1085|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 21:58:02.1252|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 21:58:03.7924|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:58:03.7994|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:58:39.3958|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 21:58:39.3958|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 21:58:40.5865|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:58:40.5865|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:58:47.6398|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 21:58:47.6398|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-24 21:58:54.0527|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 21:58:54.0527|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 21:59:00.8635|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method is called.|
+2025-10-24 21:59:00.8635|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|Customer and product lists loaded successfully.|
+2025-10-24 21:59:00.8635|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method execution completed.|
+2025-10-24 22:53:41.2450|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 22:53:42.8799|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 22:53:46.3447|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 22:53:46.4009|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 22:53:47.6894|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method is called.|
+2025-10-24 22:53:47.7507|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|Customer and product lists loaded successfully.|
+2025-10-24 22:53:47.7507|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|InsertCustomerOrder() [GET] method execution completed.|
+2025-10-24 22:55:54.6179|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-24 22:55:55.3683|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-24 22:56:12.8288|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 22:56:12.8695|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 22:56:14.9508|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-24 22:56:14.9890|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-24 22:56:55.4509|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2025-10-24 22:56:55.5085|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] Error in InsertCustomerOrder|System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at CementStoreManagementSystem.Repository.CustomerOrderRepository.InsertCustomerOrder(CustomerOrder customerOrder) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Repository\CustomerOrderRepository.cs:line 29
+   at CementStoreManagementSystem.Controllers.CustomerOrderController.InsertCustomerOrder(CustomerOrderViewModel vm) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\CustomerOrderController.cs:line 145
+2025-10-24 22:57:06.5448|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-24 22:57:06.5639|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-24 22:57:14.6244|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2025-10-24 22:57:40.5955|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] Error in InsertCustomerOrder|System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at CementStoreManagementSystem.Repository.CustomerOrderRepository.InsertCustomerOrder(CustomerOrder customerOrder) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Repository\CustomerOrderRepository.cs:line 29
+   at CementStoreManagementSystem.Controllers.CustomerOrderController.InsertCustomerOrder(CustomerOrderViewModel vm) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\CustomerOrderController.cs:line 145
+2025-10-24 22:57:48.3520|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 22:57:48.4107|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 22:57:53.0037|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 22:57:53.0179|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 22:57:54.3224|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-24 22:57:54.3347|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-24 22:58:04.9596|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2025-10-24 22:58:05.1996|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=2|
+2025-10-24 22:58:05.2120|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 22:58:05.2199|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 22:58:09.1495|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-24 22:58:09.1495|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-24 22:58:29.2379|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-24 22:58:29.2379|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-24 22:58:35.0502|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-24 22:58:35.0649|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-25 14:26:04.2917|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-25 14:26:06.7717|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-25 14:27:17.2988|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-25 14:27:18.6753|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-25 14:27:26.1121|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-25 14:27:26.6225|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-25 14:27:30.0051|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-25 14:27:30.0575|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-25 14:27:53.6445|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-25 14:27:53.6568|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-25 14:28:11.9075|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-25 14:28:11.9075|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-25 14:28:15.4159|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-25 14:28:15.4236|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-25 14:28:32.7484|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2025-10-25 14:28:32.9319|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1002|
+2025-10-25 14:28:32.9503|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-25 14:28:32.9529|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-25 14:28:41.9254|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-25 14:28:41.9745|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-25 14:28:47.9682|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-25 14:28:52.0969|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-25 14:28:52.0969|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-25 14:28:53.1902|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2025-10-25 14:28:53.1902|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2025-10-25 14:28:55.7648|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2025-10-25 14:28:55.7648|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2025-10-25 14:28:55.7648|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2025-10-25 14:28:57.0619|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2025-10-25 14:28:57.0964|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2025-10-25 14:29:01.7048|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-25 14:29:01.7048|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-25 14:31:02.6585|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2025-10-25 14:31:02.6875|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2025-10-25 14:31:03.6843|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-25 14:31:03.7035|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-25 14:31:08.4015|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2025-10-25 14:31:26.0579|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2025-10-25 14:31:27.9507|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2025-10-25 14:31:43.5369|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-25 14:31:44.4192|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-25 14:31:54.8162|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2025-10-25 14:31:56.2342|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2025-10-25 14:32:00.4887|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-25 14:32:00.5522|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2025-10-25 14:32:03.0798|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method is called.|
+2025-10-25 14:32:03.0798|WARN|CementStoreManagementSystem.Controllers.ProductController|[POST] Model validation failed while inserting product.|
+2025-10-25 14:32:03.0798|INFO|CementStoreManagementSystem.Controllers.ProductController|[POST] InsertProduct() method execution completed.|
+2025-10-25 14:32:21.2464|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is called |
+2025-10-25 14:32:22.3259|INFO|CementStoreManagementSystem.Controllers.ProductController|[GET] InsertProduct() method is executed successfully|
+2026-01-05 14:46:30.6215|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-05 14:46:31.2484|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-05 14:46:41.1058|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-05 14:46:41.2136|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:57:04.7204|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 13:57:05.6868|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 13:57:24.6503|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:57:24.9229|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:57:32.8037|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 13:57:32.8714|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 13:57:32.8714|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 13:57:37.8100|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:57:37.9182|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:57:46.8568|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 13:57:46.9635|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 13:57:54.9318|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 13:57:55.0359|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 13:58:03.0100|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:58:03.0493|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:58:13.4241|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 13:58:13.4393|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 13:58:13.4393|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 13:58:15.8931|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:58:15.9229|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:58:19.7230|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:58:19.7423|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:58:25.7859|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method is called with OrderID = 1|
+2026-01-27 13:58:28.0626|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 13:58:28.0785|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method execution completed.|
+2026-01-27 13:58:38.6074|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 13:58:38.6432|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 13:58:40.6056|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 13:58:40.7049|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 13:58:42.3725|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:58:42.3777|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:58:44.2077|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:58:44.2290|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:58:45.6802|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 13:58:45.6974|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 13:58:45.6974|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 13:58:54.2301|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:58:54.2352|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:59:05.8092|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 1006|
+2026-01-27 13:59:05.8836|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 1006|
+2026-01-27 13:59:05.8836|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 13:59:12.3449|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 1006|
+2026-01-27 13:59:12.3855|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 1006|
+2026-01-27 13:59:12.3855|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 13:59:12.4147|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:59:12.4198|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:59:18.9822|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 1007|
+2026-01-27 13:59:19.0821|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 1007|
+2026-01-27 13:59:19.0821|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 13:59:25.1550|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 1007|
+2026-01-27 13:59:25.1817|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 1007|
+2026-01-27 13:59:25.1817|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 13:59:25.2226|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:59:25.2333|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:59:30.6613|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 13:59:30.6918|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 13:59:30.6918|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 13:59:32.3649|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 13:59:32.3832|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 13:59:36.5119|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:59:36.5399|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:59:39.4428|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 13:59:39.4590|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 13:59:41.0079|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 13:59:41.0326|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 13:59:42.7268|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 13:59:42.7494|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 13:59:43.6377|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:59:43.6900|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 13:59:50.0934|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|UpdateCustomerOrder() [GET] method is called with OrderID = 1|
+2026-01-27 13:59:50.1209|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|CustomerOrder with OrderID = 1 loaded successfully.|
+2026-01-27 13:59:50.1209|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|UpdateCustomerOrder() [GET] method execution completed.|
+2026-01-27 13:59:58.6309|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 13:59:58.6580|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:00:03.0902|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:00:03.1239|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:00:06.6116|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 14:00:06.6236|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 14:00:06.6236|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 14:00:07.3640|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:00:07.3640|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:00:11.5066|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method is called with OrderID = 1|
+2026-01-27 14:00:11.6062|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:00:11.6062|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method execution completed.|
+2026-01-27 14:00:14.7006|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:00:14.7387|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:00:19.6683|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method is called with OrderID = 2|
+2026-01-27 14:00:19.7461|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:00:19.7461|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method execution completed.|
+2026-01-27 14:00:22.7141|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:00:22.7278|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:00:25.1247|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:00:25.1416|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:00:26.5052|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:00:26.5052|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:00:28.8767|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|UpdateCustomerOrder() [GET] method is called with OrderID = 1|
+2026-01-27 14:00:28.8767|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|CustomerOrder with OrderID = 1 loaded successfully.|
+2026-01-27 14:00:28.8767|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|UpdateCustomerOrder() [GET] method execution completed.|
+2026-01-27 14:00:44.5900|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:00:44.5991|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:00:46.5073|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:00:46.5564|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:01:00.9365|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:01:00.9365|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:01:12.5059|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 14:01:12.5662|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 14:01:12.5662|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 14:01:17.3694|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:01:17.3760|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:01:36.8479|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:01:36.8479|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:01:51.2437|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:01:51.2477|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:01:52.3282|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:01:52.3282|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:01:55.8646|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:01:55.9318|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:02:00.2152|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:02:00.2747|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:02:03.7990|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 14:02:03.8259|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 14:02:03.8259|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 14:02:05.3128|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:02:05.3546|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:02:12.4314|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:02:12.4604|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:02:15.1771|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:02:15.1879|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:02:21.2550|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 7|
+2026-01-27 14:02:21.2661|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 7|
+2026-01-27 14:02:21.2661|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 14:02:25.7532|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 7|
+2026-01-27 14:02:25.7678|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 7|
+2026-01-27 14:02:25.7678|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 14:02:25.7814|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:02:25.7814|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:02:33.7756|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:02:33.7896|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:02:36.3943|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:02:36.4044|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:03:06.0818|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:03:06.0978|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:04:26.7755|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method is called with OrderID = 1|
+2026-01-27 14:06:39.0430|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:06:39.0670|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method execution completed.|
+2026-01-27 14:06:43.8838|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:06:43.9419|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:06:45.7272|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:06:45.7439|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:06:49.8734|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:06:49.8901|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:06:52.1553|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:06:52.1553|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:06:58.0579|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 1|
+2026-01-27 14:06:58.1108|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 1|
+2026-01-27 14:06:58.1108|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 14:07:03.4749|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 1|
+2026-01-27 14:07:03.5155|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 1|
+2026-01-27 14:07:03.5155|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 14:07:03.5681|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:07:03.5681|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:07:09.3020|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 2|
+2026-01-27 14:07:09.3102|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 2|
+2026-01-27 14:07:09.3102|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 14:07:13.3362|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 2|
+2026-01-27 14:07:13.3433|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 2|
+2026-01-27 14:07:13.3433|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 14:07:13.3433|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:07:13.3571|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:07:15.9895|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:07:15.9982|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:07:18.9186|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:07:18.9304|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:07:23.0405|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 3|
+2026-01-27 14:07:23.0405|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 3|
+2026-01-27 14:07:23.0405|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 14:07:27.5281|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 3|
+2026-01-27 14:07:27.5410|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 3|
+2026-01-27 14:07:27.5410|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 14:07:27.5526|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:07:27.5526|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:07:30.7954|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 4|
+2026-01-27 14:07:30.8123|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 4|
+2026-01-27 14:07:30.8123|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 14:07:34.7319|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 4|
+2026-01-27 14:07:34.7319|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 4|
+2026-01-27 14:07:34.7319|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 14:07:34.7568|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:07:34.7568|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:07:38.3717|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:07:38.3862|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:07:46.5804|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method is called with OrderID = 2|
+2026-01-27 14:07:46.6350|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|Error occurred in ConfirmDeleteCustomerOrder() [POST] method.|
+2026-01-27 14:07:46.6350|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|ConfirmDeleteCustomerOrder() [POST] method execution completed.|
+2026-01-27 14:09:05.5660|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:09:07.9210|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:09:10.5583|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:09:10.5603|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:09:19.9597|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:09:20.0338|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:09:22.6318|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:09:22.7311|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:09:24.9818|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:09:25.0018|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:09:27.5678|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:09:27.5800|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:09:30.6089|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:09:30.7053|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:09:33.7373|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:09:33.8021|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:14:19.5186|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:14:24.2032|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:14:32.3022|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:14:32.4036|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:14:34.6520|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:14:34.6933|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:14:37.2823|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:14:37.2975|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:14:39.0731|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:14:39.0817|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:14:41.8214|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:14:41.8914|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:14:43.4118|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:14:43.4686|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:14:46.2671|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:14:46.3006|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:14:54.2113|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:14:54.2445|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:15:32.0067|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is called|
+2026-01-27 14:15:32.4919|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST]  inserted successfully.|
+2026-01-27 14:15:32.4919|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is executed successfully|
+2026-01-27 14:15:32.5672|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:15:32.5777|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:15:42.7077|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:15:42.7335|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:15:44.5488|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:15:44.5616|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:16:08.7334|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:16:08.9816|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1003|
+2026-01-27 14:16:08.9915|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:16:08.9915|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:16:22.7767|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:16:22.7910|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:16:31.2342|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:16:31.2785|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1004|
+2026-01-27 14:16:31.2998|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:16:31.2998|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:16:40.1512|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:16:40.1588|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:16:49.0788|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:16:49.1355|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1005|
+2026-01-27 14:16:49.1628|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:16:49.1628|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:16:54.3718|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:16:54.3803|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:17:02.5574|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:17:02.5755|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1006|
+2026-01-27 14:17:02.5885|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:17:02.5918|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:17:06.5443|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:17:06.5547|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:17:14.9235|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:17:14.9388|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1007|
+2026-01-27 14:17:14.9388|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:17:14.9388|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:17:26.5852|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:17:26.5993|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:18:02.0919|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is called|
+2026-01-27 14:18:02.1325|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST]  inserted successfully.|
+2026-01-27 14:18:02.1325|INFO|CementStoreManagementSystem.Controllers.CustomerController|InsertCustomer() [POST] method is executed successfully|
+2026-01-27 14:18:02.1484|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:18:02.1484|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:18:05.7095|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:18:05.7095|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:18:07.1671|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:18:07.1731|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:18:15.2147|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:18:15.2955|ERROR|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] Error in InsertCustomerOrder|System.Data.Entity.Validation.DbEntityValidationException: Validation failed for one or more entities. See 'EntityValidationErrors' property for more details.
+   at System.Data.Entity.Internal.InternalContext.SaveChanges()
+   at CementStoreManagementSystem.Repository.ProductRepository.UpdateProduct(Product product) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Repository\ProductRepository.cs:line 36
+   at CementStoreManagementSystem.Controllers.CustomerOrderController.InsertCustomerOrder(CustomerOrderViewModel vm) in D:\Dot_Net_Practice\CementStoreManagementSystem\CementStoreManagementSystem\Controllers\CustomerOrderController.cs:line 164
+2026-01-27 14:18:21.5743|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:18:21.5814|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:18:30.5645|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:18:30.5989|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1009|
+2026-01-27 14:18:30.6087|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:18:30.6087|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:19:58.7676|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 14:19:58.9377|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 14:19:58.9377|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 14:20:05.2358|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is called|
+2026-01-27 14:20:05.2662|INFO|CementStoreManagementSystem.Controllers.ProductController|GetProductList() method is executed successfully|
+2026-01-27 14:20:15.6210|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is called|
+2026-01-27 14:20:15.6266|INFO|CementStoreManagementSystem.Controllers.CustomerController|GetCustomerList() method is executed successfully|
+2026-01-27 14:20:26.7385|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:20:26.7776|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:20:31.3086|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:20:31.3148|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:20:46.1189|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 14:20:46.1311|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 14:20:46.1311|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|
+2026-01-27 14:20:47.3031|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:20:47.3106|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:20:49.0789|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:20:49.0920|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:20:50.3146|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder called|
+2026-01-27 14:20:50.3396|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[GET] InsertCustomerOrder executed|
+2026-01-27 14:21:02.4322|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] InsertCustomerOrder called|
+2026-01-27 14:21:02.4842|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|[POST] CustomerOrder saved successfully. ID=1010|
+2026-01-27 14:21:02.4842|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is called|
+2026-01-27 14:21:02.4842|INFO|CementStoreManagementSystem.Controllers.CustomerOrderController|GetCustomerOrderList() method is executed successfully|
+2026-01-27 14:21:09.5379|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:21:09.5489|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:21:41.3940|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method called with ID: 1015|
+2026-01-27 14:21:41.4147|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail retrieved successfully for deletion. ID: 1015|
+2026-01-27 14:21:41.4147|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|DeleteOrderDetails() [GET] method execution completed.|
+2026-01-27 14:21:46.2558|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method called with ID: 1015|
+2026-01-27 14:21:46.2725|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|OrderDetail deleted successfully. ID: 1015|
+2026-01-27 14:21:46.2725|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|ConfirmDeleteOrderDetails() [POST] method execution completed.|
+2026-01-27 14:21:46.2857|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method called.|
+2026-01-27 14:21:46.2857|INFO|CementStoreManagementSystem.Controllers.OrderDetailsController|GetOrderDetailsList() method execution completed.|
+2026-01-27 14:21:51.2284|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method is called.|
+2026-01-27 14:21:51.2385|INFO|CementStoreManagementSystem.Controllers.SupplierController|Total 4 suppliers retrieved successfully.|
+2026-01-27 14:21:51.2385|INFO|CementStoreManagementSystem.Controllers.SupplierController|GetSupplierList() method execution completed.|

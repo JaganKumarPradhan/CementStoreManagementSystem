@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="59751307f07d4d2bb194835904bac547" Name="Diagram1" ZoomLevel="64">
+        <EntityTypeShape EntityType="CementStoreDBModel.Customer" Width="1.5" PointX="0.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="CementStoreDBModel.CustomerOrder" Width="1.5" PointX="3" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="CementStoreDBModel.OrderDetail" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="CementStoreDBModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="CementStoreDBModel.Supplier" Width="1.5" PointX="0.75" PointY="1.25" IsExpanded="true" />
+        <AssociationConnector Association="CementStoreDBModel.FK__CustomerO__Custo__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="CementStoreDBModel.FK__OrderDeta__Order__4222D4EF" ManuallyRouted="false" />
+        <AssociationConnector Association="CementStoreDBModel.FK__OrderDeta__Produ__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="CementStoreDBModel.FK__Product__Supplie__398D8EEE" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

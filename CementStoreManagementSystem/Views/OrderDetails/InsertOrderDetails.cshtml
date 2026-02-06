@@ -1,0 +1,169 @@
+﻿@model CementStoreManagementSystem.Models.OrderDetail
+@{
+    ViewBag.Title = "InsertOrderDetails";
+}
+
+<style>
+    /* 🔷 Page background */
+    body {
+        background: linear-gradient(135deg, #e0f7fa, #e3f2fd);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* 🔶 InsertProduct form container */
+    form {
+        background: #ffffff;
+        width: 600px;
+        margin: 60px auto;
+        padding: 25px 40px;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Heading */
+    h2 {
+        text-align: center;
+        color: #2b547e;
+        margin-top: 30px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Table layout */
+    table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 12px;
+    }
+
+        table td:first-child {
+            font-weight: bold;
+            color: #2c3e50;
+            padding-right: 15px;
+            width: 30%;
+        }
+
+    /* Inputs and dropdowns */
+    input[type="text"],
+    input[type="number"],
+    select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        transition: 0.3s;
+        font-size: 14px;
+    }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        select:focus {
+            border-color: #5b86e5;
+            box-shadow: 0 0 8px rgba(91, 134, 229, 0.4);
+            outline: none;
+        }
+
+    /* Validation message */
+    .field-validation-error {
+        color: #e74c3c;
+        font-size: 13px;
+    }
+
+    /* Button group container */
+    .button-group {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    /* ✅ Save button */
+    input[type="submit"] {
+        background: linear-gradient(to right, #36d1dc, #5b86e5);
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-right: 10px;
+        transition: 0.3s;
+    }
+
+        input[type="submit"]:hover {
+            background: linear-gradient(to right, #5b86e5, #36d1dc);
+            transform: scale(1.05);
+        }
+
+    /* 🔄 Clear button */
+    input[type="reset"] {
+        background: linear-gradient(to right, #ff9966, #ff5e62);
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-right: 10px;
+        transition: 0.3s;
+    }
+
+        input[type="reset"]:hover {
+            background: linear-gradient(to right, #ff5e62, #ff9966);
+            transform: scale(1.05);
+        }
+
+    /* 🔙 Back to list link */
+    .button-group a {
+        background: linear-gradient(to right, #11998e, #38ef7d);
+        color: white !important;
+        padding: 10px 18px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .button-group a:hover {
+            background: linear-gradient(to right, #38ef7d, #11998e);
+            transform: scale(1.05);
+        }
+</style>
+<h2>InsertOrderDetails</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <table>
+        <tr>
+            <td>OrerID</td>
+            <td>@Html.EditorFor(x => x.OrderID)</td>
+            <td>@Html.ValidationMessageFor(x => x.OrderID) </td>
+        </tr>
+        <tr>
+            <td>ProductID</td>
+            <td>@Html.EditorFor(x => x.ProductID)</td>
+            <td>@Html.ValidationMessageFor(x => x.ProductID) </td>
+        </tr>
+        <tr>
+            <td>Quantity</td>
+            <td>@Html.EditorFor(x => x.Quantity)</td>
+            <td>@Html.ValidationMessageFor(x => x.Quantity) </td>
+        </tr>
+        <tr>
+            <td>Price</td>
+            <td>@Html.EditorFor(x => x.Price)</td>
+            <td>@Html.ValidationMessageFor(x => x.Price) </td>
+        </tr>
+        <tr>
+            <td>Total</td>
+            <td>@Html.EditorFor(x => x.Total)</td>
+            <td>@Html.ValidationMessageFor(x => x.Total) </td>
+        </tr>
+    </table>
+    <div>
+        <input type="submit" value="Save" />
+        <input type="reset" value="Clear" />
+        @Html.ActionLink("Back to list", "GetOrderDetailsList")
+    </div>
+}

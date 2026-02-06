@@ -1,0 +1,197 @@
+﻿@model CementStoreManagementSystem.ViewModel.CustomerOrderViewModel
+@{
+    ViewBag.Title = "InsertCustomerOrder";
+}
+
+<style>
+    .form-container {
+        background: linear-gradient(135deg, #e0f7fa, #e3f2fd);
+        padding: 40px;
+        border-radius: 15px;
+        width: 700px;
+        margin: 60px auto;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+        .form-container h2 {
+            text-align: center;
+            color: #2b547e;
+            margin-bottom: 20px;
+        }
+
+        .form-container table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+        }
+
+            .form-container table td:first-child {
+
+                font-weight: bold;
+                color: #2c3e50;
+                padding-right: 15px;
+            }
+
+        .form-container input[type="text"],
+        .form-container input[type="number"],
+        .form-container select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+            .form-container input[type="text"]:focus,
+            .form-container input[type="number"]:focus,
+            .form-container select:focus {
+                border-color: #5b86e5;
+                box-shadow: 0 0 8px rgba(91,134,229,0.4);
+                outline: none;
+            }
+
+    .field-validation-error {
+        color: #e74c3c;
+        font-size: 13px;
+    }
+
+    .button-group {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    input[type="submit"] {
+        background: linear-gradient(to right, #36d1dc, #5b86e5);
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-right: 10px;
+        transition: 0.3s;
+    }
+
+        input[type="submit"]:hover {
+            background: linear-gradient(to right, #5b86e5, #36d1dc);
+            transform: scale(1.05);
+        }
+
+    input[type="reset"] {
+        background: linear-gradient(to right, #ff9966, #ff5e62);
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-right: 10px;
+        transition: 0.3s;
+    }
+
+        input[type="reset"]:hover {
+            background: linear-gradient(to right, #ff5e62, #ff9966);
+            transform: scale(1.05);
+        }
+
+    .button-group a {
+        background: linear-gradient(to right, #11998e, #38ef7d);
+        color: white !important;
+        padding: 10px 18px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .button-group a:hover {
+            background: linear-gradient(to right, #38ef7d, #11998e);
+            transform: scale(1.05);
+        }
+</style>
+
+<div class="form-container">
+    <h2>Add Customer Order</h2>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <table>
+            <tr>
+                <td>Customer</td>
+                <td>@Html.DropDownListFor(x => x.CustomerID, Model.CustomerList, "--Select Customer--")</td>
+                <td>@Html.ValidationMessageFor(x => x.CustomerID)</td>
+            </tr>
+        </table>
+
+        <h3>Products</h3>
+        <table id="productTable">
+            <tr>
+                <th>Product</th>
+                <th>Price/Bag</th>
+                <th>Quantity</th>
+                <th>Total</th>
+            </tr>
+            @for (int i = 0; i < Model.Products.Count; i++)
+            {
+                <tr>
+                    <td>@Model.Products[i].ProductName</td>
+                    <td>@Model.Products[i].PricePerBag.ToString("0.00")</td>
+                    <td>
+                        <input type="number" min="0"
+                               name="Products[@i].Quantity"
+                               value="@Model.Products[i].Quantity"
+                               class="qty" data-index="@i" data-price="@Model.Products[i].PricePerBag" />
+                    </td>
+                    <td class="lineTotal">0.00</td>
+
+                    @* Hidden inputs for proper binding *@
+                    <input type="hidden" name="Products[@i].ProductID" value="@Model.Products[i].ProductID" />
+                    <input type="hidden" name="Products[@i].PricePerBag" value="@Model.Products[i].PricePerBag" />
+                    <input type="hidden" name="Products[@i].Total" value="0" />
+                </tr>
+            }
+        </table>
+
+        <h4>Total Amount: <span id="totalAmount">0.00</span></h4>
+        <input type="hidden" name="TotalAmount" id="TotalAmountHidden" value="0" />
+
+        <div class="button-group">
+            <input type="submit" value="Save" />
+            <input type="reset" value="Clear" />
+            @Html.ActionLink("Back to list", "GetCustomerOrderList")
+        </div>
+    }
+
+</div>
+
+@section scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".qty").on("input", function () {
+                var total = 0;
+                $("#productTable tr").each(function () {
+                    var qtyInput = $(this).find(".qty");
+                    if (qtyInput.length) {
+                        var price = parseFloat(qtyInput.data("price"));
+                        var qty = parseInt(qtyInput.val() || 0);
+                        var lineTotal = price * qty;
+                        $(this).find(".lineTotal").text(lineTotal.toFixed(2));
+                        total += lineTotal;
+
+                        // Update hidden inputs for model binding
+                        var index = qtyInput.data("index");
+                        $("input[name='Products[" + index + "].Quantity']").val(qty);
+                        $("input[name='Products[" + index + "].Total']").val(lineTotal.toFixed(2));
+                    }
+                });
+
+                $("#totalAmount").text(total.toFixed(2));
+                $("#TotalAmountHidden").val(total.toFixed(2));
+            });
+        });
+    </script>
+}

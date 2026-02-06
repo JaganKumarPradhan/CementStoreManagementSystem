@@ -1,0 +1,24 @@
+﻿@model CementStoreManagementSystem.Models.Supplier
+@{
+    ViewBag.Title = "GetSupplierListById";
+}
+
+<h2>GetSupplierListById</h2>
+
+<table>
+    <tr>
+        <td>Supplier Name</td>
+        <td>@Html.DisplayFor(x => x.SupplierName)</td>
+    </tr>
+    <tr>
+        <td>Mobile</td>
+        <td>@Html.DisplayFor(x => x.Mobile)</td>
+    </tr>
+    <tr>
+        <td>Address</td>
+        <td>@Html.DisplayFor(x => x.Address)</td>
+    </tr>
+</table>
+<div>
+    @Html.ActionLink("Back to list","GetSupplierList")
+</div>
